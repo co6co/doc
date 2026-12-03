@@ -1,0 +1,80 @@
+---
+layout: default
+title: 资料下载
+description: 下载本地 static 资料或网络资源
+permalink: /pages/download.html
+download_dir: /static/del/
+custom_css:
+  - /assets/css/download.css
+custom_js:
+  - /assets/js/pages/download.js
+date: 2026-12-03 10:00:00
+modify: 2026-12-03 10:00:00
+categories: [工具, 下载]
+tags: [下载]
+---
+
+<div class="download-page">
+	<h1>资料下载</h1>
+	<p class="download-intro">
+		这里汇总了随站点发布的本地资料，也可以直接填写网络地址下载其他资源。
+	</p>
+
+	{% assign download_files = site.static_files
+		| where_exp: "item", "item.path contains page.download_dir"
+		| sort: "path" %}
+
+	<div class="download-toolbar">
+		<input
+			id="download-search"
+			class="download-search"
+			type="search"
+			placeholder="搜索本地资料名称"
+			aria-label="搜索本地资料名称" />
+	</div>
+
+	<h2 class="download-section-title">
+		本地资料
+		<span class="download-count">{{ download_files.size }} 项</span>
+	</h2>
+	<ul class="download-list" id="download-list">
+		{% for file in download_files %}
+		<li class="download-item" data-name="{{ file.name | escape }}">
+			<span class="file-ext"
+				>{{ file.extname | remove: '.' | upcase | default: 'FILE' }}</span
+			>
+			<span class="file-name">{{ file.name | escape }}</span>
+			<a
+				class="download-link"
+				href="{{ file.path | relative_url }}"
+				download
+				>下载</a
+			>
+		</li>
+		{% else %}
+		<li class="download-empty">暂无本地资料，把文件放到 static/del/ 目录即可自动出现在这里。</li>
+		{% endfor %}
+	</ul>
+	<p class="download-note" id="download-empty-tip" hidden>没有匹配的资料。</p>
+
+	<h2 class="download-section-title">网络资源</h2>
+	<div class="download-remote">
+		<div class="download-fields">
+			<input
+				id="remote-url"
+				type="url"
+				placeholder="https://example.com/file.zip"
+				aria-label="网络资源地址" />
+			<input
+				id="remote-name"
+				type="text"
+				placeholder="保存文件名（可选）"
+				aria-label="保存文件名" />
+			<button id="remote-download" type="button">下载网络资源</button>
+		</div>
+		<p id="remote-status" class="download-status" role="status"></p>
+		<p class="download-note">
+			提示：同源或允许跨域的资源可直接保存到本地；受浏览器跨域限制的资源会在新窗口打开。
+		</p>
+	</div>
+</div>

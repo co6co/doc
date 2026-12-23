@@ -1,13 +1,13 @@
 ---
 layout: post
-title: ssd颗粒
-subtitle:
-date:       2022-04-21 16:33:27
+title: SSD 颗粒类型
+subtitle: SSD 闪存颗粒分类
+date: 2022-04-21 16:33:27
 categories: [dev]
+description: SSD 闪存颗粒分类：SLC/MLC/TLC/QLC 擦写寿命与速度对比。
+keywords: SSD,SLC,TLC,闪存
 tags: [dev,ssd颗粒]
 ---
-
-
 #1.技术上区分
 SLC\MLC\TLC等颗粒，
 

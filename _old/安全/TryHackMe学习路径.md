@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  TryHackMe + OverTheWire 学习路径规划
-subtitle:
-date:       2026-12-09 10:49:47
+title: TryHackMe 学习路径
+subtitle: THM 学习路径规划
+date: 2026-12-09 10:49:47
 categories: [安全]
+description: TryHackMe + OverTheWire 零基础学习路径规划。
+keywords: TryHackMe,学习路径,Kali
 tags: [安全]
 ---
 # TryHackMe + OverTheWire 学习路径规划

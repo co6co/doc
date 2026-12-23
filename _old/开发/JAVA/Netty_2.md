@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Netty_2
-subtitle:
-date:       2021-11-22 15:10:21
+title: Netty 异步模型
+subtitle: Netty Future 回调模型
+date: 2021-11-22 15:10:21
 categories: [JAVA]
+description: Netty 异步编程模型：Future 回调与事件派发。
+keywords: Netty,Future,异步
 tags: [JAVA,Netty_2]
 ---
-
-
 # 1. 概述
 简化你的应用程序代码，同时最大限度地提高性能和可维护性。
 

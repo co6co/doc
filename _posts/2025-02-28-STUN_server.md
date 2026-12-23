@@ -1,14 +1,15 @@
 ---
 layout: post
-title:  STUN server 
-
+title: STUN server
 header-img: 
-date:   2025-02-27 16:21:01
+date: 2025-02-27 16:21:01
 modify: 2025-02-27 16:35:00
 categories: [技术]
+subtitle: STUN 协议原理
+description: STUN 协议原理：NAT 穿透、公网地址探测与 ICE 配合。
+keywords: STUN,NAT穿透,UDP,RFC 5389
 tags: [STUN server,NAT ]
 ---
-
 # 1. STUN server 
 STUN（Session Traversal Utilities for NAT，NAT会话穿越应用程序）是一种网络协议，它允许位于NAT（或多重NAT）后的客户端找出自己的公网地址，
 查出自己位于哪种类型的NAT之后以及NAT为某一个本地端口所绑定的Internet端端口。这些信息被用来在两个同时处于NAT路由器之后的主机之间创建UDP通信。该协议由RFC 5389定义.

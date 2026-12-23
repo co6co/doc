@@ -1,13 +1,13 @@
 ---
 layout: post
-title: npm
-subtitle:
-date:       2021-12-14 13:39:12
+title: cnpm 镜像安装
+subtitle: npm 淘宝镜像
+date: 2021-12-14 13:39:12
 categories: [nodejs]
+description: npm 安装 cnpm 淘宝镜像源配置。
+keywords: npm,cnpm,镜像
 tags: [nodejs,npm]
 ---
-
-
 # 1.
 npm install -g cnpm –registry=http://r.cnpmjs.org
 或者

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: gvrp
-subtitle:
-date:       2022-02-09 14:28:56
+title: GVRP VLAN 注册
+subtitle: GVRP VLAN 属性注册
+date: 2022-02-09 14:28:56
 categories: [交换机]
+description: GVRP 协议：VLAN 属性单向注册与自动端口加入机制。
+keywords: GVRP,VLAN,交换机
 tags: [交换机,gvrp]
 ---
-
-
 1、VLAN属性的单向注册
 
 ![VLAN属性的单向注册](/static/dev/交换机/imgs/VLAN属性的单向注册.png)

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: springTasks
-subtitle:
-date:       2021-09-15 09:10:46
+title: "@Scheduled 定时任务"
+subtitle: Spring 定时任务 cron
+date: 2021-09-15 09:10:46
 categories: [JAVA]
+description: "@Scheduled 定时任务与 cron 表达式字段。"
+keywords: Spring,定时任务,cron
 tags: [JAVA,springTasks]
 ---
-
-
 # @Scheduled
 [cron 验证器](https://crontab.guru/),
 crontab中分为两个字段部分，day of month和day of week。

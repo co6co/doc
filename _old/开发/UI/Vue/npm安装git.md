@@ -1,13 +1,13 @@
 ---
 layout: post
-title: npm安装git
-subtitle:
-date:       2023-01-17 17:25:50
+title: npm 安装 git 仓库
+subtitle: npm install 用户名仓库
+date: 2023-01-17 17:25:50
 categories: [Vue]
+description: npm 通过用户名/仓库名直接安装 git 仓库。
+keywords: npm,git,安装
 tags: [Vue,npm安装git]
 ---
-
-
 # 1. 通过用户名安装
 ```bash
 # 直接利用用户名和仓库名进行安装

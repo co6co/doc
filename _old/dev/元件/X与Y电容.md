@@ -1,13 +1,13 @@
 ---
 layout: post
-title: X与Y电容
-subtitle:
-date:       2023-01-17 14:49:44
+title: X 与 Y 电容
+subtitle: 安规电容 X Y 电容
+date: 2023-01-17 14:49:44
 categories: [元件]
+description: 开关电源安规电容：X 差模电容与 Y 共模电容作用。
+keywords: 电容,安规,X电容,Y电容
 tags: [元件,X与Y电容]
 ---
-
-
 # 1. X电容（差模电容）和Y电容（共模电容）
 多应用于开关电源当中,都属于安规电容。
 安规电容是指用于这样的场合，即电容器失效后，不会导致电击，不危及人身安全。

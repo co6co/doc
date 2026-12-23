@@ -1,14 +1,15 @@
 ---
 layout: post
 title: Sanic及aiohttp 常用 session
-
-header-img:
+header-img: 
 date: 2026-05-22 10:15:01
 modify: 2026-05-08 08:50:01
 categories: [python]
+subtitle: Sanic session 方案
+description: Sanic session 方案：sanic-session 服务端与 CookieSession 客户端。
+keywords: sanic,session,aiohttp,redis
 tags: [session]
 ---
-
 # 1. Sanic 官方没有内置 session
 ## 1.0 方案
 主流稳定方案是用 

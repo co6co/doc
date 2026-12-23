@@ -1,13 +1,13 @@
 ---
 layout: post
-title: maven仓库
-subtitle:
-date:       2021-10-21 10:18:57
+title: Maven 仓库
+subtitle: Maven 依赖查找顺序
+date: 2021-10-21 10:18:57
 categories: [JAVA]
+description: Maven 仓库：本地、中央、远程仓库查找顺序。
+keywords: Maven,仓库,依赖
 tags: [JAVA,maven仓库]
 ---
-
-
 # 1. Maven 仓库
 [yr](https://www.cnblogs.com/qlqwjy/p/8643032.html)
 当构建一个Maven项目时，首先检查pom.xml文件以确定依赖包的下载位置，执行顺序如下：

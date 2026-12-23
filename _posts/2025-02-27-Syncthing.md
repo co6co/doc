@@ -1,14 +1,15 @@
 ---
 layout: post
-title:  Syncthing
-
+title: Syncthing
 header-img: 
-date:   2025-02-27 16:21:01
+date: 2025-02-27 16:21:01
 modify: 2025-02-27 16:35:00
 categories: [网络]
+subtitle: Syncthing 文件同步
+description: Syncthing P2P 文件同步：自定义中继服务器与连接配置。
+keywords: syncthing,文件同步,P2P,中继
 tags: [文件共享,Syncthing]
 ---
-
 # 1. Syncthing 
 连接自定义中继：
 ```

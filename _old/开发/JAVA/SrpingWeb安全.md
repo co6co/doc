@@ -1,13 +1,13 @@
 ---
 layout: post
-title: SrpingWeb安全
-subtitle:
-date:       2021-09-26 10:01:01
+title: Spring Security
+subtitle: Spring Security 过滤器链
+date: 2021-09-26 10:01:01
 categories: [JAVA]
+description: Spring Security 过滤器链 springSecurityFilterChain。
+keywords: Spring Security,过滤器,安全
 tags: [JAVA,SrpingWeb安全]
 ---
-
-
 [TOPC](Spring Security )
 
 # 1. Web Security 与  Http Security

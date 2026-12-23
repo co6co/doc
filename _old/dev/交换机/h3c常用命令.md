@@ -1,13 +1,13 @@
 ---
 layout: post
-title: h3c常用命令
-subtitle:
-date:       2021-04-21 09:05:53
+title: H3C 常用命令
+subtitle: H3C 交换机常用命令
+date: 2021-04-21 09:05:53
 categories: [交换机]
+description: H3C 交换机 ACL 编号规则与常用配置命令。
+keywords: H3C,交换机,ACL,命令
 tags: [交换机,h3c常用命令]
 ---
-
-
 # [ACL](https://www.h3c.com/cn/d_202001/1271942_30005_0.htm#_Toc30507982)
 2000～2999	报文的源IP地址
 3000～3999	报文的源IP地址、目的IP地址、报文优先级、IP承载的协议类型及特性等三、四层信息

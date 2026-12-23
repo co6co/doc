@@ -1,13 +1,13 @@
 ---
 layout: post
-title: svchost
-subtitle:
-date:       2021-09-16 09:00:22
+title: svchost 进程
+subtitle: svchost 服务宿主
+date: 2021-09-16 09:00:22
 categories: [系统]
+description: svchost.exe 服务宿主进程与服务列表。
+keywords: svchost,Windows,服务
 tags: [系统,svchost]
 ---
-
-
 [DOC](svchost.exe)
 # 1. 概述
 从`动态链接库 (DLL)` 中运行的服务的通用主机进程名称

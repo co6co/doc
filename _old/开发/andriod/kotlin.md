@@ -1,14 +1,13 @@
 ---
 layout: post
-title: kotlin
-subtitle:
-date:       2023-02-02 09:27:12
+title: Kotlin 基础
+subtitle: Kotlin 与 ART 虚拟机
+date: 2023-02-02 09:27:12
 categories: [andriod]
+description: Kotlin 基础：编译产物 class 与 ART 虚拟机。
+keywords: Kotlin,Android,ART
 tags: [andriod,kotlin]
 ---
-
-
-
 # 1. Kotlin
 Java代码确实是要先编译再运行的，但
 是Java代码编译之后生成的并不是计算机可识别的二进制文件，而是一种特殊的class文件，这

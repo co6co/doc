@@ -1,13 +1,13 @@
 ---
 layout: post
-title: dns
-subtitle:
-date:       2021-09-06 10:38:57
+title: nginx DNS 解析
+subtitle: nginx 域名缓存
+date: 2021-09-06 10:38:57
 categories: [nginx]
+description: nginx DNS 解析缓存与 reload 更新机制。
+keywords: nginx,DNS,缓存
 tags: [nginx,dns]
 ---
-
-
 # nginx 使用DNS 
 
 nginx会在启动时候将配置中涉及到的域名请求DNS解析，

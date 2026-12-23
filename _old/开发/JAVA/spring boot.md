@@ -1,14 +1,13 @@
 ---
 layout: post
-title: spring boot
-subtitle:
-date:       2021-07-09 10:28:57
+title: Spring Boot 简介
+subtitle: Spring Boot 启动器
+date: 2021-07-09 10:28:57
 categories: [JAVA]
+description: Spring Boot 简介：依赖仲裁与场景启动器 starter。
+keywords: Spring Boot,starter,自动配置
 tags: [JAVA,spring boot]
 ---
-
-
-
 # 1.简介
 ·`spring-boot-dependencies` Spring Boot的版本仲裁中心
 

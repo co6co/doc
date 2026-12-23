@@ -1,13 +1,13 @@
 ---
 layout: post
-title: 嵌入式CPU
-subtitle:
-date:       2022-04-14 09:50:18
+title: 嵌入式 CPU 架构
+subtitle: ARM64 与 AARCH64
+date: 2022-04-14 09:50:18
 categories: [dev]
+description: 嵌入式 CPU：ARM64 与 AARCH64 架构、LLVM 编译链。
+keywords: ARM64,嵌入式,CPU
 tags: [dev,嵌入式CPU]
 ---
-
-
 # 1. 概念
 ## 1.1 ARM64
 由Apple创建的，iPad称自己为ARM64，使用LLVM(增强版Gcc)

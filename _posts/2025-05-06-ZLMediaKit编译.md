@@ -1,11 +1,13 @@
 ---
 layout: post
-title:  ZLMediaKit
-
+title: ZLMediaKit
 header-img: 
-date:   2025-05-06 10:15:01
+date: 2025-05-06 10:15:01
 modify: 2025-05-06 10:15:01
 categories: [开发,编译]
+subtitle: ZLMediaKit 编译
+description: ZLMediaKit Windows 编译：源码克隆、OpenSSL、libsrtp 编译步骤。
+keywords: ZLMediaKit,流媒体,编译,cmake
 tags: [ZLMediaKit,流媒体 ]
 ---
 参考：https://juejin.cn/post/7322010571360370703

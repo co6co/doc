@@ -1,13 +1,13 @@
 ---
 layout: post
-title: service
-subtitle:
-date:       2022-04-12 11:23:23
+title: systemctl 服务管理
+subtitle: Linux 服务管理命令
+date: 2022-04-12 11:23:23
 categories: [Linux]
+description: systemctl 查看服务列表、重启服务与开机自启管理命令。
+keywords: linux,systemctl,服务管理
 tags: [Linux,service]
 ---
-
-
 # 查看服务列表
 ```
 systemctl list-unit-files --type=service  

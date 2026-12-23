@@ -1,13 +1,13 @@
 ---
 layout: post
-title: hashcat
-subtitle:
-date:       2023-04-11 16:36:15
+title: hashcat 进阶
+subtitle: hashcat 计算核心支持
+date: 2023-04-11 16:36:15
 categories: [系统]
+description: hashcat 支持多种计算核心的进阶用法。
+keywords: hashcat,OpenCL,GPU
 tags: [系统,hashcat]
 ---
-
-
 # 
 https://cloud.tencent.com/developer/article/1688161
 支持多种计算核心
@@ -172,7 +172,7 @@ Hashcat -m 2611 -a 3 -2 ?l?d dz.hash ?2?2?2?2?2?2?2?2
 (5)字典+掩码暴力破解
 Hashcat还支持一种字典加暴力的破解方法，就是在字典前后再加上暴力的字符序列，比如在字典后面加上3为数字，这种密码是很常见的。使用第六种攻击模式：
 a-6 (Hybrid dict + mask)
-如果是在字典前面加则使用第7中攻击模式也即( a-7 = Hybridmask + dict)，下面对字典文件加数字123进行破解：
+如果是在字典前面加则使用第7种攻击模式也即( a-7 = Hybridmask + dict)，下面对字典文件加数字123进行破解：
 H.exe -a 6 ffe1cb31eb084cd7a8dd1228c23617c8 password.lst ?d?d?d
 假如ffe1cb31eb084cd7a8dd1228c23617c8的密码为password123，则只要password.lst包含123即可
 
@@ -188,27 +188,27 @@ H.exe-a 2 ffe1cb31eb084cd7a8dd1228c23617c8 password.lst
 Hashcat64-m 9700 hash -a 3 ?d?d?d?d?d?d?d?d -w 3 –O
 
 (2)1-8位数字破解
-Hashcat-m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?d?d?d?d?d?d?d?d
+Hashcat -m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?d?d?d?d?d?d?d?d
 
 (3)1到8位小写字母破解
- Hashcat-m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?l?l?l?l?l?l?l?l
+ Hashcat -m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?l?l?l?l?l?l?l?l
 
 (4)8位小写字母破解
-Hashcat-m 9700 hash -a 3 ?l?l?l?l?l?l?l?l -w 3 –O
+Hashcat -m 9700 hash -a 3 ?l?l?l?l?l?l?l?l -w 3 –O
 
 (5)1-8位大写字母破解
-Hashcat-m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?u?u?u?u?u?u?u?u
+Hashcat -m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?u?u?u?u?u?u?u?u
 
 (6)8位大写字母破解
-Hashcat-m 9700 hash -a 3 ?u?u?u?u?u?u?u?u -w 3 –O
+Hashcat -m 9700 hash -a 3 ?u?u?u?u?u?u?u?u -w 3 –O
 
 (7)5位小写+ 大写+数字+特殊字符破解
-Hashcat-m 9700 hash -a 3 ?b?b?b?b?b -w 3
+Hashcat -m 9700 hash -a 3 ?b?b?b?b?b -w 3
 
 (8)使用字典进行破解
 使用password.lst字典进行暴力破解，-w 3参数是指定电力消耗
 Hashcat -m 9700 -a 0 -w 3 hash password.lst
-在执行破解成功后，hashcat会自动终止破解，并显示破解状态为Cracked，Recvoered中也会显示是否破解成功.
+在执行破解成功后，hashcat会自动终止破解，并显示破解状态为Cracked，Recovered中也会显示是否破解成功.
 破解known_hosts中的IP地址
 经过研究发现known_hosts中会对连接的IP地址进行HMAC SHA1加密，可以通过hexhosts攻击进行转换，然后通过hashcat进行暴力破解，其密码类型为160（HMAC-SHA1 (key = $salt)）。
 ```
@@ -218,36 +218,36 @@ Hashcat -m 9700 -a 0 -w 3 hash password.lst
 Hashcat64-m 9700 hash -a 3 ?d?d?d?d?d?d?d?d -w 3 –O
 
 (2)1-8位数字破解
-Hashcat-m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?d?d?d?d?d?d?d?d
+Hashcat -m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?d?d?d?d?d?d?d?d
 
 (3)1到8位小写字母破解
- Hashcat-m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?l?l?l?l?l?l?l?l
+ Hashcat -m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?l?l?l?l?l?l?l?l
 
 (4)8位小写字母破解
-Hashcat-m 9700 hash -a 3 ?l?l?l?l?l?l?l?l -w 3 –O
+Hashcat -m 9700 hash -a 3 ?l?l?l?l?l?l?l?l -w 3 –O
 
 (5)1-8位大写字母破解
-Hashcat-m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?u?u?u?u?u?u?u?u
+Hashcat -m 9700 hash -a 3 --increment --increment-min 1--increment-max 8 ?u?u?u?u?u?u?u?u
 
 (6)8位大写字母破解
-Hashcat-m 9700 hash -a 3 ?u?u?u?u?u?u?u?u -w 3 –O
+Hashcat -m 9700 hash -a 3 ?u?u?u?u?u?u?u?u -w 3 –O
 
 (7)5位小写+ 大写+数字+特殊字符破解
-Hashcat-m 9700 hash -a 3 ?b?b?b?b?b -w 3
+Hashcat -m 9700 hash -a 3 ?b?b?b?b?b -w 3
 
 (8)使用字典进行破解
 使用password.lst字典进行暴力破解，-w 3参数是指定电力消耗
 Hashcat -m 9700 -a 0 -w 3 hash password.lst
-在执行破解成功后，hashcat会自动终止破解，并显示破解状态为Cracked，Recvoered中也会显示是否破解成功.
+在执行破解成功后，hashcat会自动终止破解，并显示破解状态为Cracked，Recovered中也会显示是否破解成功.
 破解known_hosts中的IP地址
 经过研究发现known_hosts中会对连接的IP地址进行HMAC SHA1加密，可以通过hexhosts攻击进行转换，然后通过hashcat进行暴力破解，其密码类型为160（HMAC-SHA1 (key = $salt)）。
 ```
 
 ```
 (1)计算HMAC SHA1值
-gitclone https://github.com/persona5/hexhosts.git
-cdhexhosts
-gcchexhosts.c -lresolv -w -o hexhosts
+git clone https://github.com/persona5/hexhosts.git
+cd hexhosts
+gcc hexhosts.c -lresolv -w -o hexhosts
 ./hexhosts
 获取known_hosts的HMAC SHA1加密值：
 注意：known_hosts值一定要正确，可以将known_hosts文件复制到hexhosts文件目录。
@@ -256,16 +256,17 @@ gcchexhosts.c -lresolv -w -o hexhosts
 hashcat-a 1 -m 160 known_hosts.hash ips_left.txt ips_right.txt --hex-salt
 组合攻击是将ips_left.txt和ips_right.txt进行组合，形成完整的IP地址进行暴力破解。
 
-ips_left.txt和ips_right.txt文件可以用以下代码进行生成：
+# 生成 ips_left/ips_right 两个文件（65536 行 IP 前后半段，供 -a 1 拼接）
 ip-gen.sh：
 for a in `seq 0 255`
 do
-for b in `seq0 255`
+for b in `seq 0 255`
 do
-echo"$a.$b." >> ips_left.txt
-echo"$a.$b" >> ips_right.txt
+echo "$a.$b." >> ips_left.txt     # 前段：xxx.xxx.
+echo "$a.$b" >> ips_right.txt      # 后段：xxx.xxx
 done
 done
+```
 
 (3)使用掩码进行攻击
 hashcat -a 3 -m 160 known_hosts.hash ipv4.hcmask--hex-salt
@@ -289,50 +290,50 @@ Decoded IP: 10.130.237.59
 
 ```
 (1)9位数字破解
-Hashcat64.exe-a 3 --force d98d28ca88f9966cb3aaefebbfc8196f ?d?d?d?d?d?d?d?d?d
+Hashcat64.exe -a 3 --force d98d28ca88f9966cb3aaefebbfc8196f ?d?d?d?d?d?d?d?d?d
 单独破解一条md5值需要加force参数
 
 (2)9位字母破解
-Hashcat64.exe-a 3 --force d98d28ca88f9966cb3aaefebbfc8196f ?l?l?l?l?l?l?l?l?l
+Hashcat64.exe -a 3 --force d98d28ca88f9966cb3aaefebbfc8196f ?l?l?l?l?l?l?l?l?l
 破解带盐discuz密码
 7位数字，7秒时间破解完成任务。
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?d?d?d?d?d?d?d
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?d?d?d?d?d?d?d
 
 8位数字破解，9秒时间破解完成任务。：
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?d?d?d?d?d?d?d?d
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?d?d?d?d?d?d?d?d
 
 9位数字破解，9秒时间破解完成任务。
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?d?d?d?d?d?d?d?d?d
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?d?d?d?d?d?d?d?d?d
 
 (1)6位小写字母
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l
 
 (2)7位小写字母
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l?l
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l?l
 
 (3)8位小写字母
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l?l?l 9分钟左右完成破解任务
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l?l?l 9分钟左右完成破解任务
 
 (4)9位小写字母
-Hashcat64.exe-a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l?l?l?l -O
+Hashcat64.exe -a 3 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?l?l?l?l?l?l?l?l?l -O
 
 字母加数字
-Hashcat64.exe-a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2?2
+Hashcat64.exe -a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2?2
 
 (3)7位大写字母
-Hashcat64.exe-a 3 –force –m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?u?u?u?u?u?u?u
+Hashcat64.exe -a 3 –force –m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 ?u?u?u?u?u?u?u
 
 (4)6到8位数字破解
-Hashcat64.exe-a 3 –force –m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463--increment --increment-min 6 --increment-max 8 ?l?l?l?l?l?l?l?l
+Hashcat64.exe -a 3 –force –m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463--increment --increment-min 6 --increment-max 8 ?l?l?l?l?l?l?l?l
 
 (1)使用数字加字母混合6位进行破解
- Hashcat64.exe-a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2 -O
+ Hashcat64.exe -a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2 -O
 
 (2)使用数字加字母混合7位进行破解，破解时间4分16秒
- Hashcat64.exe-a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2?2 –O
+ Hashcat64.exe -a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2?2 –O
 
 (3)使用数字加字母混合8位进行破解
-Hashcat64.exe-a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2?2?2 -O
+Hashcat64.exe -a 3 --force -m 2611 -2 ?d?l ffe1cb31eb084cd7a8dd1228c23617c8:f56463?2?2?2?2?2?2?2?2 -O
 
 字典破解模式
 Hashcat64.exe-a 0 --force -m 2611 ffe1cb31eb084cd7a8dd1228c23617c8:f56463 password.lst

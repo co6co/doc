@@ -1,14 +1,13 @@
 ---
 layout: post
-title: crunch
-subtitle:
-date:       2023-04-11 10:28:53
+title: crunch 命令
+subtitle: crunch 手册
+date: 2023-04-11 10:28:53
 categories: [系统]
+description: crunch 字典生成工具使用手册。
+keywords: crunch,字典,生成
 tags: [系统,crunch]
 ---
-
-
-
 CRUNCH(1)                                                                             General Commands Manual                                                                             CRUNCH(1)
 
 NAME

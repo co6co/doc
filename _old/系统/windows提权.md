@@ -1,13 +1,13 @@
 ---
 layout: post
-title: windows提权
-subtitle:
-date:       2023-04-07 15:50:30
+title: Windows 提权
+subtitle: TrustedInstaller 提权
+date: 2023-04-07 15:50:30
 categories: [系统]
+description: Windows 10/11 获取 TrustedInstaller 提权方法。
+keywords: Windows,提权,权限
 tags: [系统,windows提权]
 ---
-
-
 # 1. 交互式服务
 获得 Trustedinstaller 的方式是，通过交互式服务检测，但是在最新的 Windows 11（Windows 10）中，这种方法已经失效了。
 

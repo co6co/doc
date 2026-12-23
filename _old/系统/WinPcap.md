@@ -1,13 +1,13 @@
 ---
 layout: post
-title: WinPcap
-subtitle:
-date:       2021-10-13 15:22:18
+title: WinPcap 抓包
+subtitle: WinPcap 与 Win10Pcap
+date: 2021-10-13 15:22:18
 categories: [系统]
+description: WinPcap 4.1.3 与 Win10Pcap 抓包库区别。
+keywords: WinPcap,抓包,NDIS
 tags: [系统,WinPcap]
 ---
-
-
 # 概述
 
 1. WinPcap：目前最新的版本是 4.1.3，它兼容于 NDIS 5.x driver model。

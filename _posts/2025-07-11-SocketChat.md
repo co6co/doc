@@ -1,14 +1,15 @@
 ---
 layout: post
 title: Rocket.Chat
-
-header-img:
+header-img: 
 date: 2025-03-26 10:15:01
 modify: 2025-03-26 10:15:01
 categories: [工具, Rocket.Chat]
-tags: [sanic]
+subtitle: Rocket.Chat 部署
+description: Rocket.Chat 聊天系统部署：EPEL 源、系统更新与安装。
+keywords: rocket.chat,部署,聊天,服务器
+tags: [Rocket.Chat, 部署, 聊天]
 ---
-
 # 1. 环境准备
 
 ```

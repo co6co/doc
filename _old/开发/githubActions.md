@@ -1,13 +1,13 @@
 ---
 layout: post
-title: githubActions
-subtitle:
-date:       2023-07-06 13:37:04
+title: GitHub Actions
+subtitle: CI 持续集成
+date: 2023-07-06 13:37:04
 categories: [开发]
+description: GitHub Actions 持续集成：actions 脚本化。
+keywords: GitHub Actions,CI,自动化
 tags: [开发,githubActions]
 ---
-
-
  # 1. GitHub Action
 持续集成由很多操作组成，比如抓取代码、运行测试、登录远程服务器，发布到第三方服务等等。
 GitHub 把这些操作就称为 actions。

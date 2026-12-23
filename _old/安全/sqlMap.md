@@ -1,13 +1,13 @@
 ---
 layout: post
-title: sqlMap
-subtitle:
-date:       2021-05-06 15:53:35
+title: sqlMap 注入类型
+subtitle: sqlmap 五种注入模式
+date: 2021-05-06 15:53:35
 categories: [安全]
+description: sqlmap 五种注入模式：布尔盲注、时间盲注等。
+keywords: sqlmap,注入,SQL注入
 tags: [安全,sqlMap]
 ---
-
-
 # SqlMap 注入类型
 sqlmap支持五种不同的注入模式：
 

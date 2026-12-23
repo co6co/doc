@@ -1,13 +1,13 @@
 ---
 layout: post
-title: windowsLOG
-subtitle:
-date:       2021-07-28 09:27:44
+title: Windows 日志
+subtitle: 系统安全日志路径
+date: 2021-07-28 09:27:44
 categories: [系统]
+description: Windows 系统与安全事件日志路径。
+keywords: Windows,日志,evtx
 tags: [系统,windowsLOG]
 ---
-
-
 系统日志：
 %SystemRoot%\System32\Winevt\Logs\System.evtx
 安全日志：

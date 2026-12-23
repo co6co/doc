@@ -1,7 +1,11 @@
 ---
-layout: default
+layout: post
 title: python.py 转exe
+date: 2023-07-24 10:00:01
 categories: [工具,python]
+subtitle: PyInstaller 打包 exe
+description: 使用 PyInstaller 将 Python 脚本打包为 exe，讲解 --onefile、-n、-p 等常用参数。
+keywords: pyinstaller,python打包,exe,onefile
 tags: [python,打包,转exe]
 ---
 

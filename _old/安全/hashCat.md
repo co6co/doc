@@ -1,12 +1,13 @@
 ---
 layout: post
-title: hashCat
-subtitle:
+title: hashcat 常用命令
+subtitle: hashcat 命令与快捷键
 date: 2023-07-18 14:35:34
 categories: [安全]
+description: hashcat 简介：破解进度快捷键与常用命令。
+keywords: hashcat,破解,命令
 tags: [安全, hashcat]
 ---
-
 # 1.　hashcat简介
 
 按s键查看破解进度，`p`键暂停，`r`键继续破解，`q`键退出破解

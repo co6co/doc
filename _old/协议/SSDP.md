@@ -1,13 +1,13 @@
 ---
 layout: post
-title: SSDP
-subtitle:
-date:       2023-03-15 14:47:33
+title: SSDP 简单网络发现协议
+subtitle: SSDP 协议原理
+date: 2023-03-15 14:47:33
 categories: [协议]
+description: SSDP 简单网络发现协议：多播地址与无配置发现机制。
+keywords: SSDP,协议,发现
 tags: [协议,SSDP]
 ---
-
-
 # simple Server Discovery Protocol 简单网络发现协议
 网络客户提供一种无需任何配置、管理和维护网络设备服务的机制；
 采用基于通知和发现路由的多播发现方式实现；

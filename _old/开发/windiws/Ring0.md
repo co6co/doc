@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Ring0
-subtitle:
-date:       2023-01-11 15:39:42
+title: Ring0 特权级
+subtitle: CPU 特权级概念
+date: 2023-01-11 15:39:42
 categories: [windiws]
+description: Ring 0 特权级：危险指令与系统崩溃。
+keywords: Ring0,内核,特权
 tags: [windiws,Ring0]
 ---
-
-
 # 1. Ring 0
 在CPU的所有指令中，有一些指令是非常危险的，如果用错了会导致系统崩溃。
 比如：清除内存数据、设置时钟等。

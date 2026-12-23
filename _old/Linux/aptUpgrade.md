@@ -1,13 +1,13 @@
 ---
 layout: post
-title: aptUpgrade
-subtitle:
-date:       2023-06-12 16:27:21
+title: apt 源升级修复
+subtitle: apt 源升级问题修复
+date: 2023-06-12 16:27:21
 categories: [Linux]
+description: Kali apt 升级报错时删除 sources.list.d 旧源并更换软件源的方法。
+keywords: apt,kali,升级,软件源
 tags: [Linux,aptUpgrade]
 ---
-
-
 1. 命令
 ```
 rm -rf /etc/apt/sources.list.d		# 2020kali 对更新源的问题做了安全加固，

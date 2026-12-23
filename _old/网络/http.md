@@ -1,13 +1,13 @@
 ---
 layout: post
-title: http
-subtitle:
-date:       2021-12-02 09:21:17
+title: HTTP 协议
+subtitle: HTTP 半双工协议
+date: 2021-12-02 09:21:17
 categories: [网络]
+description: HTTP 协议：半双工特性与消息结构。
+keywords: HTTP,协议,网络
 tags: [网络,http]
 ---
-
-
 [DOC](HttpTTP)
 
 # 0. 概述

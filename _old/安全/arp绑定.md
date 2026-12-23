@@ -1,13 +1,13 @@
 ---
 layout: post
-title: arp绑定
-subtitle:
-date:       2021-05-19 17:38:27
+title: ARP 绑定
+subtitle: Windows ARP 绑定
+date: 2021-05-19 17:38:27
 categories: [安全]
+description: Windows arp 绑定：查询接口与静态 ARP 绑定命令。
+keywords: ARP,windows,绑定
 tags: [安全,arp绑定]
 ---
-
-
 # mac
 1.查询接口
 ```

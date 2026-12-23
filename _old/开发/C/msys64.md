@@ -1,13 +1,13 @@
 ---
 layout: post
-title: msys64
-subtitle:
-date:       2022-04-01 10:47:23
+title: 交叉编译步骤
+subtitle: configure 交叉编译
+date: 2022-04-01 10:47:23
 categories: [C]
+description: 交叉编译 configure 步骤与 --prefix 安装路径。
+keywords: 交叉编译,configure,编译
 tags: [C,msys64]
 ---
-
-
 (TOC)[交叉编译]
 
 # 1. 编译步骤

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: 删除windows服务
-subtitle:
-date:       2021-08-26 16:30:59
+title: 移除 Xbox
+subtitle: PowerShell 移除应用
+date: 2021-08-26 16:30:59
 categories: [系统]
+description: PowerShell Get-AppxPackage 移除 Xbox 应用。
+keywords: Windows,Xbox,PowerShell
 tags: [系统,删除windows服务]
 ---
-
-
 1. 移除 Xbox
 ```
 echo 移除 Xbox 相关应用...

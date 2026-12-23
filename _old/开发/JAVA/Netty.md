@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Netty
-subtitle:
-date:       2021-09-27 11:32:52
+title: Netty 异步框架
+subtitle: Netty 架构与设计理念
+date: 2021-09-27 11:32:52
 categories: [JAVA]
+description: Netty 异步事件驱动网络框架架构与哲学。
+keywords: Netty,异步,网络框架
 tags: [JAVA,Netty]
 ---
-
-
  asynchronous event-driven （异步事件驱动）的网络应用框架
  Netty 大大简化了网络程序的开发过程比如 TCP 和 UDP 的 socket 服务的开发
  哲学设计理念

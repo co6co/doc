@@ -1,13 +1,13 @@
 ---
 layout: post
-title: USB3.0
-subtitle:
-date:       2021-05-31 15:27:39
+title: USB 接口颜色识别
+subtitle: USB 2.0 与 3.0 接口识别
+date: 2021-05-31 15:27:39
 categories: [dev]
+description: USB 接口颜色含义：蓝色 USB3.0、黑色 USB2.0 与支持特性。
+keywords: USB,USB3.0,接口
 tags: [dev,USB3.0]
 ---
-
-
 # 颜色
 `蓝色`的代表那是USB 3.0，`黑色`的代表USB 2.0，
 如果电脑上只有黑色的，那基本上可以说这台电脑只有USB 2.0，没有USB 3.0，

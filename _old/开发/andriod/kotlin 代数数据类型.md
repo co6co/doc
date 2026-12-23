@@ -1,13 +1,13 @@
 ---
 layout: post
-title: kotlin 代数数据类型
-subtitle:
-date:       2023-03-17 11:53:24
+title: Kotlin ADT
+subtitle: 代数数据类型
+date: 2023-03-17 11:53:24
 categories: [andriod]
+description: Kotlin 代数数据类型 ADT：和类型与积类型。
+keywords: Kotlin,ADT,代数
 tags: [andriod,kotlin 代数数据类型]
 ---
-
-
 # 1. 代数数据类型（Algebraic Data Type，ADT）
 在计算机编程，特别是函数式编程与类型理论中ADT是一种组合类型（composite type）。
 例如：一个类型由其他类型组合而成，两个常用的代数类型是“和（sum）”类型与“积(product)”类型。

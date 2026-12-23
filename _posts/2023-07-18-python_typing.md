@@ -1,13 +1,13 @@
 ---
 layout: post
 title: typing模块和类型注解
-subtitle: 
-description: 在 Python 3.5 中，Python PEP 484 引入了类型注解（type hints），在 Python 3.6 中，PEP 526 又进一步引入了变量注解（Variable Annotations）
-date:       2023-7-18 12:03:16
+subtitle: 类型注解与 typing 模块
+description: Python typing 模块与类型注解：PEP 484/526 引入的变量注解，List、Tuple、Dict 等泛型用法。
+date: 2023-7-18 12:03:16
 categories: [技术,python]
+keywords: typing,类型注解,type hints,PEP 484,Python
 tags: [python]
 ---
-
 # 1. 变量注解
 示例：
 ```

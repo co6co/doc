@@ -1,12 +1,13 @@
 ---
 layout: post
-title: vuex
-subtitle:
+title: Vuex 状态管理
+subtitle: Vuex 跨组件数据
 date: 2021-04-15 13:22:45
 categories: [Vue]
+description: Vuex 状态管理：解决跨组件数据共享与刷新初始化问题。
+keywords: Vuex,Vue,状态管理
 tags: [Vue, vuex]
 ---
-
 # vuex 状态管理
 
 vuex是状态管理，是为了解决**跨组件之间数据共享**问题的，

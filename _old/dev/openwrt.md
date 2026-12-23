@@ -1,14 +1,13 @@
 ---
 layout: post
-title: openwrt
-subtitle:
-date:       2023-05-25 10:56:00
+title: OpenWrt 系统基础
+subtitle: OpenWrt 系统基础配置
+date: 2023-05-25 10:56:00
 categories: [dev]
+description: OpenWrt 系统基础：中文语言包、uname 架构查询。
+keywords: openwrt,luci,系统
 tags: [dev,openwrt]
 ---
-
-
-
 # 1.  系统基础
 ```
 luci-i18n-base-zh-cn # 中文

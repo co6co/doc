@@ -1,13 +1,13 @@
 ---
 layout: post
-title: fastCgi
-subtitle:
-date:       2021-10-15 09:35:07
+title: FastCGI 协议
+subtitle: FastCGI record 结构
+date: 2021-10-15 09:35:07
 categories: [other]
+description: FastCGI 通信协议 record header 与 body。
+keywords: FastCGI,协议,后端
 tags: [other,fastCgi]
 ---
-
-
 # 概述
 通信协议，和HTTP协议一样，都是进行数据交换的一个通道；
 服务器中间件和某个语言后端进行数据交换的协议，Fastcgi协议由`多个record`组成。

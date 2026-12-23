@@ -1,9 +1,11 @@
 ---
 layout: post
-title: OverTheWire Bandit 关卡记录
-subtitle:
-date:       2026-12-17 10:49:47
+title: Bandit 相关命令
+subtitle: OverTheWire Bandit 命令
+date: 2026-12-17 10:49:47
 categories: [安全]
+description: OverTheWire Bandit 关卡常用命令：find 查找文件。
+keywords: OverTheWire,Bandit,linux
 tags: [安全]
 ---
 # 相关命令

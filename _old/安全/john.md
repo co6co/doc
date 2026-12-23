@@ -1,12 +1,13 @@
 ---
 layout: post
-title: john
-subtitle:
+title: John the Ripper
+subtitle: JTR 破解命令
 date: 2023-07-18 14:35:34
 categories: [安全]
+description: John The Ripper 简介与通用破解命令。
+keywords: john,JTR,破解
 tags: [安全, john]
 ---
-
 # 简介
 
 [John The Ripper](https://www.openwall.com/john/)

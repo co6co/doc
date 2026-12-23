@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Gradle
-subtitle:
-date:       2023-02-01 11:51:58
+title: Gradle 构建
+subtitle: Gradle Groovy DSL
+date: 2023-02-01 11:51:58
 categories: [andriod]
+description: Gradle 项目构建工具：Groovy DSL 配置。
+keywords: Gradle,构建,Android
 tags: [andriod,Gradle]
 ---
-
-
 # Gradle
 是一个非常先进的项目构建工具，
 它使用了一种基于Groovy的领域特定语言（DSL）来进行项目设置，

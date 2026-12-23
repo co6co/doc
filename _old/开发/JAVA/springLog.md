@@ -1,13 +1,13 @@
 ---
 layout: post
-title: springLog
-subtitle:
-date:       2021-09-30 09:36:10
+title: Spring 日志
+subtitle: Spring Boot 日志配置
+date: 2021-09-30 09:36:10
 categories: [JAVA]
+description: Spring Boot 日志：Logback、Log4J2 与 JUL 配置。
+keywords: Spring,日志,Logback
 tags: [JAVA,springLog]
 ---
-
-
 [DOC]LOG
 
 # 1.Spring Boot

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: location
-subtitle:
-date:       2021-05-28 13:19:20
+title: location 匹配规则
+subtitle: nginx location 优先级
+date: 2021-05-28 13:19:20
 categories: [nginx]
+description: nginx location 匹配优先级与正则规则。
+keywords: nginx,location,匹配
 tags: [nginx,location]
 ---
-
-
 # location 匹配规则
 (=) > (完整路径) > (^~ 路径) > (~,~* 正则顺序) > (部分起始路径) > (/)
 ##　说明：

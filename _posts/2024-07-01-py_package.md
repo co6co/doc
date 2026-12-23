@@ -1,13 +1,14 @@
 ---
 layout: post
-title:  python包上传包
-subtitle: python 虚拟环境、包上传
-description: python 创建虚拟环境，将包上传到 pypi
+title: python包上传包
+subtitle: Python 包上传 PyPI
+description: Python 虚拟环境创建与包上传 PyPI：virtualenv、conda、workon。
 header-img: 
-date:       2024-07-01 15:12:01
-update:     2024-12-21 20:16:01
+date: 2024-07-01 15:12:01
 categories: [python]
 tags: [虚拟环境,发布包,conda,workon,virtualenv]
+keywords: python,虚拟环境,包发布,pypi,conda
+update: 2024-12-21 20:16:01
 ---
 # 安装虚环境
 ## 1. virtualenv

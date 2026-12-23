@@ -1,13 +1,13 @@
 ---
 layout: post
 title: PowerShell
-subtitle:
-date:       2021-10-14 10:38:21
+subtitle: PowerShell 升级
+date: 2021-10-14 10:38:21
 categories: [系统]
+description: PowerShell 基础与版本升级命令。
+keywords: PowerShell,Windows,脚本
 tags: [系统,PowerShell]
 ---
-
-
 # PowerShell
 # 2. 升级
 //查看版本

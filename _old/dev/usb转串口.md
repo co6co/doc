@@ -1,13 +1,13 @@
 ---
 layout: post
-title: usb转串口
-subtitle:
-date:       2021-09-09 11:37:20
+title: USB 转串口
+subtitle: USB 转串口桥接芯片
+date: 2021-09-09 11:37:20
 categories: [dev]
+description: USB 转串口原理：FT232、CH340、PL2303 桥接芯片与 DB9 输出。
+keywords: USB转串口,CH340,FT232,UART
 tags: [dev,串口,ttl,rs-232,rs-482]
 ---
-
-
 # 1. USB转串口
 ---
 USB转串口设备内部通常包含一个USB转UART桥接芯片（如FT232、CH340、PL2303等）。

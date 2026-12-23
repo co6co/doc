@@ -1,13 +1,13 @@
 ---
 layout: post
-title: log
-subtitle:
-date:       2021-09-07 10:24:05
+title: nginx 日志
+subtitle: log_format 指令
+date: 2021-09-07 10:24:05
 categories: [nginx]
+description: nginx log_format 日志格式指令。
+keywords: nginx,日志,log_format
 tags: [nginx,log]
 ---
-
-
 # 1. log 基础
 ## 1.1 log_format指令
 	语法: `log_format name string …;`

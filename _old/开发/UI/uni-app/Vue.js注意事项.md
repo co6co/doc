@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Vue.js注意事项
-subtitle:
-date:       2021-04-08 10:33:36
+title: uni-app Vue 差异
+subtitle: uni-app 平台差异
+date: 2021-04-08 10:33:36
 categories: [uni-app]
+description: uni-app 发布 H5 与 App 小程序的 Vue 语法差异。
+keywords: uni-app,Vue,差异
 tags: [uni-app,Vue.js注意事项]
 ---
-
-
 # 注意事项
 - uni-app 在发布到H5时支持所有vue的语法；
 - 发布到App和小程序时，由于平台限制，**无法实现全部vue语法**

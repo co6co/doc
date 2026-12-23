@@ -1,13 +1,13 @@
 ---
 layout: post
-title: MSF
-subtitle:
-date:       2021-04-22 09:21:21
+title: MSF Metasploit
+subtitle: Metasploit Framework 基础
+date: 2021-04-22 09:21:21
 categories: [安全]
+description: Metasploit Framework：Exploit 渗透与 Payload 载荷概念。
+keywords: MSF,Metasploit,渗透
 tags: [安全,MSF]
 ---
-
-
 # Metasploit Framework  简称 MSF
 msf中有很多漏洞利用exp与payload
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: shell
-subtitle:
-date:       2022-04-26 09:06:55
+title: shell 脚本基础
+subtitle: Shell 脚本语法速查
+date: 2022-04-26 09:06:55
 categories: [Linux]
+description: Shell 脚本基础：符号、变量、运算符、echo、重定向与 for 循环语法。
+keywords: shell,linux,脚本,bash
 tags: [Linux,shell]
 ---
-
-
 # 1. 符号
 ## 1.1 参数
  ```

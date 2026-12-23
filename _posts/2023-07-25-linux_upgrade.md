@@ -1,11 +1,13 @@
 ---
 layout: post
 title: KALI Linux 升级
-date:       2023-7-25 15:02:01
+date: 2023-7-25 15:02:01
 categories: [技术,linux]
+subtitle: Kali Linux 系统升级
+description: Kali Linux 升级流程：apt upgrade、密钥失效修复与更换软件源。
+keywords: kali,linux升级,apt,密钥,软件源
 tags: [升级,linux,kali]
 ---
-
 # 1. Linux升级
 ## 1.1 查看版本
 ```

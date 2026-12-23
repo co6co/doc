@@ -1,13 +1,13 @@
 ---
 layout: post
-title: zook
-subtitle:
-date:       2022-07-13 16:17:39
+title: ZooKeeper 白名单
+subtitle: 4lw 命令白名单
+date: 2022-07-13 16:17:39
 categories: [开发]
+description: ZooKeeper 限制 tcp 四字命令白名单配置。
+keywords: ZooKeeper,4lw,白名单
 tags: [开发,zook]
 ---
-
-
 # 1. 限制tcp使用4字命令的白名单
 ```
 /conf/zoo.cfg

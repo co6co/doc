@@ -1,12 +1,13 @@
 ---
 layout: post
-title: Promise
-subtitle:
+title: Promise 用法
+subtitle: Promise 基本用法
 date: 2021-04-15 16:20:10
 categories: [Vue]
+description: Promise 基本用法：resolve reject 链式调用。
+keywords: Promise,Vue,异步
 tags: [Vue, Promise]
 ---
-
 # promise
 
 ```

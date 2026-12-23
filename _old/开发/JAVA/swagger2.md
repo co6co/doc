@@ -1,13 +1,13 @@
 ---
 layout: post
-title: swagger2
-subtitle:
-date:       2022-01-13 10:13:46
+title: Swagger2 注解
+subtitle: Swagger2 @Api 参数
+date: 2022-01-13 10:13:46
 categories: [JAVA]
+description: Swagger2 常用注解：@Api 与接口文档参数。
+keywords: Swagger,API,文档
 tags: [JAVA,swagger2]
 ---
-
-
 ## 1. 常用参数
 ## 1.1 @Api 用在请求的类上，表示对类的说明
     

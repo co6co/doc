@@ -1,11 +1,13 @@
 ---
 layout: post
 title: PYthon进程线程
-date:       2023-7-27 15:02:01
+date: 2023-7-27 15:02:01
 categories: [python]
+subtitle: Python 线程用法
+description: Python threading 线程用法：start、join、setDaemon 的区别与守护线程原理。
+keywords: python,线程,threading,join,守护线程
 tags: [进程,线程]
 ---
-
 # 1. 进程
 # 2. 线程
 ## 2.1 简介

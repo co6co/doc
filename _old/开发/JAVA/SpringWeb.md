@@ -1,13 +1,13 @@
 ---
 layout: post
-title: SpringWeb
-subtitle:
-date:       2022-12-21 15:42:26
+title: Spring MVC 流程
+subtitle: DispatcherServlet 请求流程
+date: 2022-12-21 15:42:26
 categories: [JAVA]
+description: Spring MVC DispatcherServlet 请求处理流程。
+keywords: Spring,MVC,DispatcherServlet
 tags: [JAVA,SpringWeb]
 ---
-
-
 # 1. DispatcherServlet
   继承自HttpServlet，协调组织不同组件，完成请求处理和返回响应的工作
   整个流程：

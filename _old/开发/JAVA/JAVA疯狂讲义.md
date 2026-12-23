@@ -1,13 +1,13 @@
 ---
 layout: post
-title: JAVA疯狂讲义
-subtitle:
-date:       2021-06-30 09:49:17
+title: Java 基本数据类型
+subtitle: Java 数据类型转换
+date: 2021-06-30 09:49:17
 categories: [JAVA]
+description: Java 基本数据类型与类型转换规则。
+keywords: Java,数据类型,基础
 tags: [JAVA,JAVA疯狂讲义]
 ---
-
-
 # 基本数据类型
 	char	-->
 				int-->long-->float-->double

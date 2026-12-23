@@ -1,13 +1,13 @@
 ---
 layout: post
-title: TS
-subtitle:
-date:       2022-12-05 17:06:56
+title: TS 传输流文件
+subtitle: TS 文件三层结构
+date: 2022-12-05 17:06:56
 categories: [协议]
+description: TS 传输流文件：h264 编码、三层结构与直播流。
+keywords: TS,传输流,h264
 tags: [协议,TS]
 ---
-
-
 ts文件为传输流文件，视频编码主要格式h264/mpeg4，音频为acc/MP3。
 [](/static/协议/img/1.png)
 ts文件分为三层：

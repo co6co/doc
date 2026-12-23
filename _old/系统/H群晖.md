@@ -1,13 +1,13 @@
 ---
 layout: post
-title: H群晖
-subtitle:
-date:       2023-04-18 14:43:38
+title: 群晖引导
+subtitle: ARPL 群晖引导
+date: 2023-04-18 14:43:38
 categories: [系统]
+description: 群晖 ARPL 引导工具制作引导盘。
+keywords: 群晖,ARPL,引导
 tags: [系统,H群晖]
 ---
-
-
 # 1. 引导
 ## 1.1 准备
 - 引导工具 [ARPL](https://github.com/fbelavenuto/arpl/releases/tag/v1.1-beta2a)

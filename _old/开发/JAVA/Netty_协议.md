@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Netty_协议
-subtitle:
-date:       2021-11-30 09:27:00
+title: Netty WebSocket
+subtitle: WebSocket 升级握手
+date: 2021-11-30 09:27:00
 categories: [JAVA]
+description: Netty WebSocket 协议：HTTP 升级握手机制。
+keywords: Netty,WebSocket,协议
 tags: [JAVA,Netty_协议]
 ---
-
-
 # 1. webSocket
 从标准的HTTP或者HTTPS协议切换到WebSocket时，将会使用一种称为升级握手的机制,因此始终以HTTP/S作为开始，然后再执行升级。
 这个升级动作发生的确切时刻，可能会发生在启动时，也可能会发生在请求了某个特定的URL之后。

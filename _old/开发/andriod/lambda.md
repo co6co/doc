@@ -1,13 +1,13 @@
 ---
 layout: post
-title: lambda
-subtitle:
-date:       2023-03-20 15:48:14
+title: Kotlin Lambda
+subtitle: Kotlin 函数类型
+date: 2023-03-20 15:48:14
 categories: [andriod]
+description: Kotlin Lambda 集合操作与真正的函数类型。
+keywords: Kotlin,Lambda,函数
 tags: [andriod,lambda]
 ---
-
-
 # 1. Lamdba
 在Kotlin的集合操作库中Lambda已经被广泛使用，集合操作中使用Lambda会使得代码变得非常简洁和优雅，
 但这种简洁和优雅会带来一些额外的开销；

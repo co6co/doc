@@ -1,13 +1,13 @@
 ---
 layout: post
-title: windows7安装
-subtitle:
-date:       2021-05-18 15:25:49
+title: Win7 安装
+subtitle: Win7 驱动提取
+date: 2021-05-18 15:25:49
 categories: [系统]
+description: Windows 7 安装：显卡驱动提取与 USB 驱动。
+keywords: Windows 7,安装,驱动
 tags: [系统,windows7安装]
 ---
-
-
 1. 提取下载的驱动包
 Nvidia388.13驱动里，用压缩软件打开这个exe文件，仅提取Display.Driver文件夹，此文件夹即显卡驱动，把它解压出来
 

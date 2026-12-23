@@ -1,13 +1,13 @@
 ---
 layout: post
-title: HTML5+
-subtitle:
-date:       2021-04-08 12:04:55
+title: uni-app HTML5+
+subtitle: uni-app 原生能力调用
+date: 2021-04-08 12:04:55
 categories: [uni-app]
+description: uni-app 内置 HTML5+ 引擎调用原生能力。
+keywords: uni-app,HTML5+,原生
 tags: [uni-app,HTML5+]
 ---
-
-
 uni-app App 端`内置 HTML5+ 引擎`，让 js 可以直接调用丰富的`原生能力`。
 `小程序`及 `H5 `等平台是`没有 HTML5+ `扩展规范的
 在普通的 H5+ 项目中，需要使用 `document.addEventListener` 监听原生扩展的事件。

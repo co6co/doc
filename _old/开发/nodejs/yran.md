@@ -1,14 +1,13 @@
 ---
 layout: post
-title: yran
-subtitle:
-date:       2022-10-19 10:34:56
+title: yarn 命令
+subtitle: yarn 全局目录
+date: 2022-10-19 10:34:56
 categories: [nodejs]
+description: yarn global bin 与 global dir 命令。
+keywords: yarn,全局,命令
 tags: [nodejs,yran]
 ---
-
-
-
 # 查看目录
 ```
 yarn global bin  #查看Bin 所在目录

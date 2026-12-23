@@ -1,13 +1,13 @@
 ---
 layout: post
-title: android
-subtitle:
-date:       2023-03-22 17:12:17
+title: Snackbar 优化
+subtitle: Android Snackbar 用法
+date: 2023-03-22 17:12:17
 categories: [andriod]
+description: Android Snackbar 取代 Toast 的消息提示用法。
+keywords: Android,Snackbar,UI
 tags: [andriod,android]
 ---
-
-
 # 1. 优化 Snackbar
 取代用户和应用程序之间消息传递[Toast]；,解决一些问题，热暖是全新的外观模式：
 ```

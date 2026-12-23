@@ -1,13 +1,13 @@
 ---
 layout: post
-title: git
-subtitle:
-date:       2021-10-12 17:22:22
+title: git SSL 证书问题
+subtitle: git SSL 证书报错
+date: 2021-10-12 17:22:22
 categories: [开发]
+description: git SSL certificate problem 关闭 sslVerify 解决。
+keywords: git,SSL,证书
 tags: [开发,git]
 ---
-
-
 # git 
 error:SSL certificate problem: self signed certificat
 `git config --global http.sslVerify "false"`

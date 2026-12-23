@@ -1,13 +1,13 @@
 ---
 layout: post
-title: mysql
-subtitle:
-date:       2021-08-31 11:42:10
+title: MySQL 安装
+subtitle: MySQL zip 安装
+date: 2021-08-31 11:42:10
 categories: [数据库]
+description: MySQL zip 版安装：环境变量与服务注册。
+keywords: MySQL,安装,环境变量
 tags: [数据库,mysql]
 ---
-
-
 # 安装服务：
 `C:\Program Files\MySQL\MySQL Server 5.6\bin>mysqld --install "mysql56" --defaults-file="C:/ProgramData/MySQL/MySQL Server 5.6/my.ini"`
 

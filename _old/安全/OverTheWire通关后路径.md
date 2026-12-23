@@ -1,12 +1,13 @@
 ---
 layout: post
-title: OverTheWire 通关之后：进阶学习路径
-subtitle:
-date:       2026-12-09 10:49:47
+title: Bandit 通关后路径
+subtitle: Bandit 之后进阶路线
+date: 2026-12-09 10:49:47
 categories: [安全]
+description: OverTheWire Bandit 通关后进阶学习路径：Natas 与实操。
+keywords: OverTheWire,学习路径,安全
 tags: [安全]
 ---
-
 # OverTheWire 通关之后：进阶学习路径
 
 > 前提：Bandit 34 关已通关，命令行熟练

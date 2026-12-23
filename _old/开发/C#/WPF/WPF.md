@@ -1,12 +1,13 @@
 ---
 layout: post
-title: WPF
-subtitle:
+title: WPF XAML 属性
+subtitle: WPF TypeConverter 机制
 date: 2021-06-30 17:32:28
 categories: [WPF]
+description: WPF XAML 属性映射与 TypeConverter 转换机制。
+keywords: WPF,XAML,TypeConverter
 tags: [WPF, WPF]
 ---
-
 # 1 attribute="value"
 
 因Xaml 的语法限制 - 一个类能使用Xaml 的语法进行申明，并允许属性与Xaml 标签的 attribute 相互映射，需要为这些属性准备适当的***转换时机*** - value 为字符串，复杂度有限，Xaml的使用者需要手写一个格式负责的串已满足赋值要求

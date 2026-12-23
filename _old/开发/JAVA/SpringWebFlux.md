@@ -1,13 +1,13 @@
 ---
 layout: post
-title: SpringWebFlux
-subtitle:
-date:       2022-12-27 15:25:52
+title: Spring WebFlux
+subtitle: WebFlux 组件介绍
+date: 2022-12-27 15:25:52
 categories: [JAVA]
+description: Spring WebFlux 响应式组件：HttpHandler 适配。
+keywords: WebFlux,Spring,响应式
 tags: [JAVA,SpringWebFlux]
 ---
-
-
 # 2. WebFlux 组件介绍
 ## 2.1 HttpHandler
 一个简单的处理请求和相应的抽象，用户适配不同HTTP服务器的API

@@ -1,14 +1,13 @@
 ---
 layout: post
-title: 虚拟机安装openWrt
-subtitle:
-date:       2022-04-15 16:40:13
+title: 虚拟机安装 OpenWrt
+subtitle: VM 安装 OpenWrt 步骤
+date: 2022-04-15 16:40:13
 categories: [dev]
+description: 虚拟机安装 OpenWrt：vmdk 挂载与 x86 固件部署。
+keywords: openwrt,虚拟机,vmdk
 tags: [dev,虚拟机安装openWrt]
 ---
-
-
-
 # 1. 新建空的linux虚拟机；
 	磁盘8G
 # 2. 将上一步生成的vmdk文件以磁盘的形式挂载到一个已经安装好Ubuntu64的虚拟机上，挂载好后，在Ubuntu64系统中一般是/dev/sdb；

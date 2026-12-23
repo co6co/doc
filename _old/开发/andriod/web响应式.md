@@ -1,13 +1,13 @@
 ---
 layout: post
-title: web响应式
-subtitle:
-date:       2023-04-24 10:40:46
+title: 响应式编程
+subtitle: 非阻塞异步模型
+date: 2023-04-24 10:40:46
 categories: [andriod]
+description: 响应式编程解决的问题与非阻塞异步模型。
+keywords: 响应式,异步,Reactive
 tags: [andriod,web响应式]
 ---
-
-
 # 1. web
 ## 1.1 非阻塞异步编程模型
 相应式编程为了解决什么问题：

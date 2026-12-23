@@ -1,13 +1,13 @@
 ---
 layout: post
-title: CPU
-subtitle:
-date:       2021-08-11 10:46:11
+title: CPU 核心与主频
+subtitle: CPU 核心、线程与主频
+date: 2021-08-11 10:46:11
 categories: [dev]
+description: CPU 基础：核心数、超线程、默频与睿频原理。
+keywords: CPU,核心,主频,睿频
 tags: [dev,CPU]
 ---
-
-
 #1. CPU
 
 ## 1.1  核心

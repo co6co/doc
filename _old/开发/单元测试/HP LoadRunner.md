@@ -1,12 +1,13 @@
 ---
 layout: post
-title: HP LoadRunner
-subtitle:
+title: LoadRunner 工具
+subtitle: LoadRunner 组件说明
 date: 2022-11-18 10:33:02
 categories: [单元测试]
+description: HP LoadRunner 虚拟用户生成器等组件说明。
+keywords: LoadRunner,测试,工具
 tags: [单元测试, HP LoadRunner]
 ---
-
 #工具说明
 
 ```

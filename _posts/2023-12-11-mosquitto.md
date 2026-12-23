@@ -1,11 +1,12 @@
 ---
 layout: post
 title: mosquitto
-subtitle: 
-description: 
+subtitle: mosquitto 认证配置
+description: mosquitto MQTT broker 认证配置与用户权限设置方法。
 header-img: 
 date: 2023-12-11 9:17:01
 categories: [工具]
+keywords: mosquitto,mqtt,认证,配置
 tags: [mosquitto]
 ---
 

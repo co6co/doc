@@ -1,13 +1,13 @@
 ---
 layout: post
-title: SELinux
-subtitle:
-date:       2021-09-10 13:43:44
+title: SELinux 安全增强 Linux
+subtitle: SELinux 原理与配置
+date: 2021-09-10 13:43:44
 categories: [Linux]
+description: SELinux（安全增强型 Linux）原理：安全架构、LSM 模块与管理员管控访问权限的机制。
+keywords: SELinux,linux,安全,LSM
 tags: [Linux,SELinux]
 ---
-
-
 # 1.安全增强型 Linux（SELinux）
 采用安全架构的 Linux® 系统，
 它能够让管理员更好地管控哪些人可以访问系统。

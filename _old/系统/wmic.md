@@ -1,13 +1,13 @@
 ---
 layout: post
-title: wmic
-subtitle:
-date:       2021-09-29 09:59:57
+title: wmic 命令
+subtitle: wmic 运行模式
+date: 2021-09-29 09:59:57
 categories: [系统]
+description: wmic 交互与非交互模式命令。
+keywords: wmic,Windows,命令
 tags: [系统,wmic]
 ---
-
-
 [COD](WIMC 命令)
 # 1. 简介
 运行模式：

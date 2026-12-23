@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Android开发经验
-subtitle:
-date:       2023-04-23 11:34:48
+title: Android MVC
+subtitle: Android MVC 模式
+date: 2023-04-23 11:34:48
 categories: [andriod]
+description: Android 开发经验：MVC 分层与单元测试原则。
+keywords: Android,MVC,架构
 tags: [andriod,Android开发经验]
 ---
-
-
 # 模型
 ## 1.1 MVC
 - mvc中 Model类没有对Android类的任何引用，应可以直接进行单元测试；

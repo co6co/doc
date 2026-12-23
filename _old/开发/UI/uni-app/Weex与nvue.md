@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Weex与nvue
-subtitle:
-date:       2021-04-08 11:24:32
+title: nvue 原生渲染
+subtitle: uni-app nvue 渲染
+date: 2021-04-08 11:24:32
 categories: [uni-app]
+description: uni-app nvue 原生渲染与 webview 渲染区别。
+keywords: uni-app,nvue,Weex
 tags: [uni-app,Weex与nvue]
 ---
-
-
 # uni-app 使用Weex/nvue的注意事项
 - uni-app 内置 基于 weex 改进的原生渲染引擎。
 - vue页面，则使用webview渲染，nvue页面(native vue的缩写)，则使用原生渲染。

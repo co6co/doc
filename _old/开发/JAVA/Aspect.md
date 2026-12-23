@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Aspect
-subtitle:
-date:       2022-12-15 10:43:42
+title: AOP execution 语法
+subtitle: AOP execution 切入点
+date: 2022-12-15 10:43:42
 categories: [JAVA]
+description: Spring AOP execution 切入点表达式语法。
+keywords: AOP,Spring,execution
 tags: [JAVA,Aspect]
 ---
-
-
 # execution
 ```
 execution (<修饰符>? <返回类型><方法名>(<参数>)<异常>?)

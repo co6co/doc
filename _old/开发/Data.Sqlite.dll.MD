@@ -1,9 +1,11 @@
 ---
 layout: post
 title: Data.Sqlite.dll
-subtitle:
 date:       2021-05-08 09:26:41
 categories: [开发]
+subtitle: Data.Sqlite.dll 说明
+description: Data.Sqlite.dll 说明：sqlite 数据库驱动的引用与使用。
+keywords: Data.Sqlite,sqlite,dll
 tags: [开发,Data.Sqlite.dll]
 ---
 

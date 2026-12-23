@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Http基础
-subtitle:
-date:       2023-01-06 16:29:15
+title: HTTP 基础
+subtitle: HTTP 关键 Header
+date: 2023-01-06 16:29:15
 categories: [http]
+description: HTTP 基础：关键 Header 与请求结构。
+keywords: HTTP,Header,协议
 tags: [http,Http基础]
 ---
-
-
 # 1. http 
 ## 1.1 关键Header
 

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: MyBatis 防SQL 注入
-subtitle:
-date:       2021-04-21 14:11:32
+title: MyBatis 防注入
+subtitle: # 与 $ 区别
+date: 2021-04-21 14:11:32
 categories: [数据库]
+description: MyBatis # 与 $ 区别：预编译防 SQL 注入。
+keywords: MyBatis,SQL注入,预编译
 tags: [数据库,MyBatis 防SQL 注入]
 ---
-
-
 # SQL 注入
 ## 1.#和$的区别。
 这两个符号非常的像Shell中的魔幻符号，但好在只有两种情况。

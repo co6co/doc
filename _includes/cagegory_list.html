@@ -1,14 +1,13 @@
-
 <ul class="categories">
-    <!--for category in site.categories -->
-	{% for category in all_categories %} 
-	<li id="cat-{{ category[0] | slugify }}">
-		<strong>{{ category[0] }}</strong>
+{% for category in all_categories %}
+	{% assign cat_posts = all_posts | where_exp: "p", "p.categories contains category" | sort: 'date' | reverse %}
+	<li id="cat-{{ category | slugify }}">
+		<strong>{{ category }}</strong>
 		<ul>
-			{% for post in category[1] %}
+			{% for post in cat_posts %}
 			<li><a href="{{ post.url }}">{{ post.title }}</a></li>
 			{% endfor %}
 		</ul>
 	</li>
-	{% endfor %}
+{% endfor %}
 </ul>

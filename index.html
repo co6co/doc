@@ -46,7 +46,7 @@ next_text: 上一页
     {% for cat in all_categories %}
       {% assign cat_posts = all_posts | where_exp: "p", "p.categories contains cat" %}
       {% if cat_posts.size > 0 %}
-        <a class="cat-card" href="{{ '/views/categories' | relative_url }}">
+        <a class="cat-card" href="{{ '/views/categories' | relative_url }}#cat-{{ cat | slugify }}">
           <span class="cat-name">{{ cat }}</span>
           <span class="cat-count">{{ cat_posts.size }}<small>篇</small></span>
         </a>

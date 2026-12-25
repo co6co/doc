@@ -14,3 +14,4 @@ gem "jekyll-paginate"
 gem "jekyll-seo-tag"
 gem 'tzinfo'
 gem 'tzinfo-data' 
+gem "jekyll-minifier"

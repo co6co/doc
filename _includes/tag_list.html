@@ -1,9 +1,10 @@
 <ul>
-    {% for tag in site.tags %}
+    {% for tag in all_tags %}
+	{% assign cat_posts = all_posts | where_exp: "p", "p.tags contains tag" | sort: 'date' | reverse %}
       <li>
-        <strong>{{ tag[0] }}</strong>
+        <strong>{{ tag }}</strong>
         <ul>
-          {% for post in tag[1] %}
+          {% for post in cat_posts %}
             <li><a href="{{ post.url }}">{{ post.title }}
               <!--<p>{{post.excerpt}}</p>-->
             </a></li>

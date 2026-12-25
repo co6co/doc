@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-
+{% include all.html %}
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 
@@ -15,7 +15,7 @@ layout: null
    <email>{{ site.author.email }}</email>
  </author>
 
- {% for post in site.posts %}
+ {% for post in all_posts %}
  <entry>
    <title>{{ post.title | xml_escape }}</title>
    <link href="{{ site.url }}{{ site.baseurl }}{{ post.url }}"/>
@@ -23,24 +23,6 @@ layout: null
    <id>{{ site.url }}{{ post.id }}</id>
    <content type="html">{{ post.excerpt | xml_escape }}</content>
  </entry>
- {% endfor %}
-  {% for post in site.aq %}
- <entry>
-   <title>{{ post.title | xml_escape }}</title>
-   <link href="{{ site.url }}{{ site.baseurl }}{{ post.url }}"/>
-   <updated>{{ post.date | date_to_xmlschema }}</updated>
-   <id>{{ site.url }}{{ post.id }}</id>
-   <content type="html">{{post.excerpt | xml_escape }}</content>
- </entry>
- {% endfor %}
- {% for post in site.old %}
- <entry>
-   <title>{{ post.title | xml_escape }}</title>
-   <link href="{{ site.url }}{{ site.baseurl }}{{ post.url }}"/>
-   <updated>{{ post.date | date_to_xmlschema }}</updated>
-   <id>{{ site.url }}{{ post.id }}</id>
-   <content type="html">{{post.excerpt | xml_escape }}</content>
- </entry>
- {% endfor %}
+ {% endfor %} 
  
 </feed>

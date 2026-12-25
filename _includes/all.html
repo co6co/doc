@@ -1,0 +1,8 @@
+{% assign all_posts = site.posts | concat: site.old %}
+{% assign all_categories = all_posts | map: 'categories' | flatten | uniq | sort %}
+{% assign all_tags = all_posts | map: 'tags' | flatten | uniq | sort %}
+
+ 
+{% assign total_posts = all_posts | size %}
+{% assign all_categories = all_posts | map: 'categories' | uniq | compact | sort %}
+{% assign total_tags = all_posts | map: 'tags' | uniq | compact | size %}

@@ -5,10 +5,7 @@ previous_text: 下一页
 next_text: 上一页
 ---
 
-{% assign all_posts = site.posts | concat: site.aq | concat: site.old %}
-{% assign total_posts = all_posts | size %}
-{% assign all_categories = all_posts | map: 'categories' | uniq | compact | sort %}
-{% assign total_tags = all_posts | map: 'tags' | uniq | compact | size %}
+{% include all.html %}
 
 <!-- ==================== Hero ==================== -->
 <section class="hero">

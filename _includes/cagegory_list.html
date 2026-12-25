@@ -1,5 +1,7 @@
+
 <ul class="categories">
-	{% for category in site.categories %}
+	<!--{% for category in site.categories %}-->
+	{% for category in all_categories %} 
 	<li id="cat-{{ category[0] | slugify }}">
 		<strong>{{ category[0] }}</strong>
 		<ul>

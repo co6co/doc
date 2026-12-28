@@ -1,10 +1,9 @@
 ---
 layout: null
 ---
-{% include all.html %}
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-
+ {% include all.html %}
  <title>{{ site.title }}</title>
  <link href="{{ '/atom.xml' | relative_url }}" rel="self"/>
  <link href="{{ site.url }}{{ site.baseurl }}/"/>

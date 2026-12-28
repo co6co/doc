@@ -6,7 +6,7 @@ timezone: Asia/Shanghai
 title: 七仟炁清
 url: https://blog.co6co.top
 paginate: 10 # 每页显示的文章数
-paginate_path: '/page:num/' # 分页链接格式
+paginate_path: '/page/:num' # 分页链接格式
 baseurl: ''
 permalink: pretty
 future: true

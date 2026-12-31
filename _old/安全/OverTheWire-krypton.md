@@ -1,7 +1,7 @@
 
 ---
 layout: post
-title: kypton 古典加密
+title: kypton古典加密
 subtitle: OverTheWire kypton 关卡
 date: 2026-12-30 10:49:47
 categories: [安全]
